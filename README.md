@@ -100,7 +100,7 @@ A web-based school library management system designed to digitize library operat
 
 <div align="center">
 
-<a href="https://t.me/nomon0v_r">
+<a href="https://t.me/numan0v_r">
   <img src="https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white"/>
 </a>
 <a href="https://www.instagram.com/numan0v.uz/">
