@@ -23,6 +23,7 @@ I build responsive websites for businesses and individuals: landing pages, busin
 
 | Project | Description | Stack | Links |
 |---|---|---|---|
+| **Black Horse Motors** | Sports car dealership: catalog, search and sorting, favorites, detail modal, validated contact form | HTML, CSS, JavaScript | [Live Demo](https://numan0v.github.io/black-horse/) · [Code](https://github.com/numan0v/black-horse) |
 | **Al-jabr Library** | School library management system: students, books, borrowing and returns, librarian dashboard | Python, Django | [Live Demo](https://numanov.pythonanywhere.com/) |
 | **Golden Restaurant** | Premium restaurant website with menu, photo gallery and responsive layout | HTML, CSS, JavaScript | [Live Demo](https://numan0v.github.io/golden-restaurant/) · [Code](https://github.com/numan0v/golden-restaurant) |
 | **Propharm** | Pharmacy website with a clean interface for medicines, vitamins and healthcare products | HTML, CSS | [Code](https://github.com/numan0v/Propharm) |
